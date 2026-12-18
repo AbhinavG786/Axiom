@@ -1,0 +1,5 @@
+/actions_log.jsonl
+/axiom
+*.exe
+*.out
+*.test
